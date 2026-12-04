@@ -2,7 +2,7 @@
 
 **Estudiante de Análisis y Desarrollo de Software**
 
-Busco un **contrato de aprendizaje** en desarrollo de software. En mis proyectos de formación he construido APIs REST, trabajado con bases de datos y documentado cómo ejecutar y probar los servicios.
+En mis proyectos de formación he construido APIs REST, trabajado con bases de datos y documentado cómo ejecutar y probar los servicios.
 
 ## Proyectos destacados
 
